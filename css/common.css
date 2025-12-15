@@ -1,0 +1,138 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+ol,ul,li {list-style: none;}
+a {text-decoration: none; color: #333; display: inline-block; font-size: 1.4rem;}
+
+html {font-size: 10px;}
+body {font-family: "NotoSansKR", sans-serif; font-size: 1.6rem; overflow-x: hidden;}
+
+img {display: inline-block;}
+button {border: none; background: none; cursor: pointer;}
+
+
+
+.flex_btw {display: flex; justify-content: space-between;}
+.flex_ctr {display: flex; justify-content: center;}
+.flex_str {display: flex; justify-content: flex-start;}
+.flex_end {display: flex; justify-content: flex-end;}
+.flex_ard {display: flex; justify-content: space-around;}
+.flex_evn {display: flex; justify-content: space-evenly;}
+.flex_wrap {flex-wrap: wrap;}
+
+.blind {font-size: 0; position: absolute; left: -9999px;}
+
+.hide {display: none;}
+
+/* skip */
+#skipToContent {position: absolute; width: 100%; margin: 0 auto;}
+#skipToContent a {display: block; height: 1px; margin-bottom: -1px; overflow:hidden; white-space:nowrap; width: 1px;}
+#skipToContent ul li {float: left}
+#skipToContent a:focus, #skipToContent a:active {height: 18px; width: 130px; padding: 5px; color: #000; text-align: center; font-weight: bold; margin: 0;}
+
+/* 키프레임*/
+@keyframes fade-top{
+    0% {top: -100px; opacity: 0;}
+    100% {top: 0; opacity: 1;}
+}
+
+@keyframes fade-left{
+    0% {left: -100px; opacity: 0;}
+    100% {left: 0; opacity: 1;}
+}
+
+@keyframes fade-right{
+    0% {right: -100px; opacity: 0;}
+    100% {right: 0; opacity: 1;}
+}
+
+@keyframes fade-d_right{
+    0% {right: -200px; opacity: 0;}
+    100% {right: 0; opacity: 1;}
+}
+
+@keyframes fade-bottom{
+    0% {top: 100px; opacity: 0;}
+    100% {top: 0; opacity: 1;}
+}
+
+@keyframes fade-in{
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+
+
+
+/* 미디어쿼리*/
+@media screen and (max-width: 1716px) {
+   html {font-size: 9px;}
+}
+
+@media screen and (max-width: 1170px) {
+    html {font-size: 8px;}
+
+    #header .slider_wrap .slider .main_img1 {height: 700px;}
+    #header .slider_wrap .slider .main_img2 {height: 700px;}
+
+}
+
+@media screen and (max-width: 980px) {
+    html {font-size: 7px;}
+
+    #header .header_bar .gnb {display: none;}
+    #header .header_bar .m_gnb {display: flex;}
+    #header .slider_wrap .slider .main_img1 {height: 600px;}
+    #header .slider_wrap .slider .main_img2 {height: 600px;}
+}
+
+@media screen and (max-width: 767px) {
+   
+
+    #header .slider_wrap .slider .main_img1 {height: 500px;}
+    #header .slider_wrap .slider .main_img2 {height: 500px;}
+}
+
+
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 100;
+    src: url(../font/NotoSansKR-ExtraLight.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 300; 
+    src: url(../font/NotoSansKR-Light.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 400;
+    src: url(../font/NotoSansKR-Regular.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 500;
+    src: url(../font/NotoSansKR-Medium.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 600;
+    src: url(../font/NotoSansKR-SemiBold.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 700;
+    src: url(../font/NotoSansKR-Bold.ttf) format('ttf');
+}
+
+@font-face {
+    font-family: 'NotoSansKR';
+    font-weight: 800;
+    src: url(../font/NotoSansKR-ExtraBold.ttf) format('ttf');
+}
+
+
